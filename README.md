@@ -1,5 +1,6 @@
 # .NET 8 + Electron.js Cross-Platform POS Bridge
 
+[![CI](https://github.com/syednaimulhassan/dotnet-electron-pos-bridge/actions/workflows/ci.yml/badge.svg)](https://github.com/syednaimulhassan/dotnet-electron-pos-bridge/actions/workflows/ci.yml)
 [![C#](https://img.shields.io/badge/C%23-.NET%208-512BD4?logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
 [![Electron.js](https://img.shields.io/badge/Desktop-Electron.js-47848F?logo=electron&logoColor=white)](https://www.electronjs.org/)
 [![Architecture](https://img.shields.io/badge/Pattern-Clean%20Architecture-0F766E)](#architecture)

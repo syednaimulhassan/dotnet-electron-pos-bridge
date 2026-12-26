@@ -7,15 +7,17 @@ on:
     branches: [ main ]
 
 jobs:
-  dotnet-build:
+  dotnet-build-and-test:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: '8.0.x'
-      - name: Restore and Build .NET 8 API
+      - name: Build .NET 8 API
         run: dotnet build backend-dotnet/PosBridge.Api.csproj --configuration Release
+      - name: Run xUnit test suite
+        run: dotnet test backend-dotnet/PosBridge.Tests/PosBridge.Tests.csproj --configuration Release --verbosity normal
 
   electron-syntax-check:
     runs-on: ubuntu-latest

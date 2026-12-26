@@ -46,6 +46,12 @@ desktop-electron/
 ```
 
 ---
+# Run .NET 8 API
+dotnet run --project backend-dotnet/PosBridge.Api.csproj
+
+# Run Electron Desktop POS Bridge
+cd desktop-electron && npm install && npm start
+
 
 ## Author
 

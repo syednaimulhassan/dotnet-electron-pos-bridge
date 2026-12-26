@@ -5,6 +5,7 @@
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <RootNamespace>PosBridge.Api</RootNamespace>
+    <DefaultItemExcludes>$(DefaultItemExcludes);PosBridge.Tests\**</DefaultItemExcludes>
   </PropertyGroup>
 
 </Project>
